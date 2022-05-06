@@ -4,7 +4,7 @@ This documentation aims to help with setting up the project for use in the Unity
 
 ### Notes:
 
-This will require you to have a GitHub account, as you will need to fork the repository if you wish to contribute any changes you may make.
+This will require you to have a GitHub account if you wish to contribute any changes you may make, as you will need to fork the repository in order to do this.
 
 This will require you to have a Unity account and to download Unity Hub with the Unity version 2021.2.15.
 
