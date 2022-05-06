@@ -1,15 +1,17 @@
 
 ### Note: This will require you to be logged into a GitHub account.
 
-A fork is a copy of a repository.
+The main NSMB-MarioVsLuigi repository is hosted on GitHub at https://github.com/ipodtouch0218/NSMB-MarioVsLuigi. If you wish to make changes to the code and then contribute them to the main repo, you must create a fork. A fork is a copy of the repository where you are free to make changes as you wish, without it effecting the original. If you make a change that you wish to be added to the game, you can create a pull request to merge them to the main repository, this guide will go into more detail on pull requests later.
 
-This will allow you to make changes without directly affecting the original project repository.
+Forking the repository is relatively simple, however as noted this does require a GitHub account. The first step to forking the repo is to go to the main repository's page (https://github.com/ipodtouch0218/NSMB-MarioVsLuigi) and pressing the fork button at the top right of the page. This will create a copy of the repository under the repositories tab on your profile.
 
-The fork button will appear at the top right of the repository page: <br />
-![image](https://user-images.githubusercontent.com/58569761/167225504-6a8e3a24-efac-48c0-a422-293418c144c9.png)<br />
-After pressing the fork button, you should be taken to this page: <br />
-![image](https://user-images.githubusercontent.com/58569761/167226054-8a277dfd-8bc1-4329-9abb-10e484db757f.png)<br />
-Simply press the "Create Fork" button to continue
+### Related help pages:
+
+https://help.github.com/articles/fork-a-repo
+
+https://help.github.com/articles/how-do-i-add-a-collaborator
+
+https://help.github.com/articles/using-pull-requests
 
 
 
