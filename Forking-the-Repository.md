@@ -1,5 +1,6 @@
 
-### Note: This will require you to be logged into a GitHub account. (Ignore this step if you do not wish to contribute to the project)
+### Note: This will require you to be logged into a GitHub account.
+### You can ignore this step if you do not wish to contribute changes to the game.
 
 The main NSMB-MarioVsLuigi repository is hosted on GitHub at https://github.com/ipodtouch0218/NSMB-MarioVsLuigi. If you wish to make changes to the code and then contribute them to the main repo, you must create a fork. A fork is a copy of the repository where you are free to make changes as you wish, without it effecting the original. If you make a change that you wish to be added to the game, you can create a pull request to merge them to the main repository, this guide will go into more detail on pull requests later.
 
