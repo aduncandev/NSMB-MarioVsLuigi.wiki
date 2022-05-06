@@ -1,6 +1,6 @@
 Welcome to the NSMB-MarioVsLuigi Wiki.
 
-This documentation aims to help with setting up the project for use in the Unity editor.
+This documentation aims to help with setting up the project for use in the Unity editor in order to contribute to the project, or even just break the game, up to you.
 
 ### Notes:
 
@@ -8,7 +8,7 @@ This will require you to have a GitHub account, as you will need to fork the rep
 
 This will require you to have a Unity account and to download Unity Hub with the Unity version 2021.2.15.
 
-This will require you to download either git, or the GitHub desktop application.
+This will require you to download either Git, or the GitHub desktop application.
 
 ### Downloads
 
