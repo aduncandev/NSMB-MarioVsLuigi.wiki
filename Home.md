@@ -1,4 +1,4 @@
-Welcome to the NSMB-MarioVsLuigi Wiki.
+## Welcome to the NSMB-MarioVsLuigi Wiki.
 
 This documentation aims to help with setting up the project for use in the Unity editor in order to contribute to the project, or even just break the game, up to you.
 
