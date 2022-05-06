@@ -1,8 +1,6 @@
 
 ## Note: This will require you to be logged into a GitHub account.
 
-### Forking the Repository:
-
 A fork is a copy of a repository.
 
 This will allow you to make changes without directly affecting the original project repository.
