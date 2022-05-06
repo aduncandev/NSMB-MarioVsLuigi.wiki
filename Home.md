@@ -5,8 +5,8 @@ This documentation aims to help with setting up the project for use in the Unity
 ### Notes:
 
 This will require you to have a GitHub account if you wish to: <br />
-Contribute any changes made to the project<br />
-Use the GitHub desktop program for cloning the repository
+1. Contribute any changes made to the project<br />
+2. Use the GitHub desktop program to clone the repository
 
 This will require you to have a Unity account and to download Unity Hub with the Unity version 2021.2.15.
 
