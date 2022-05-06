@@ -1,4 +1,3 @@
-# Forking and Cloning the Repository
 
 ### Note: This will require you to be logged into a GitHub account.
 
