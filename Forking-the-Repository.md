@@ -9,8 +9,6 @@ Forking the repository is relatively simple, however as noted this does require 
 
 https://help.github.com/articles/fork-a-repo
 
-https://help.github.com/articles/how-do-i-add-a-collaborator
-
 https://help.github.com/articles/using-pull-requests
 
 
