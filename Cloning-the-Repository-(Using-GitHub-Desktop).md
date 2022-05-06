@@ -1,1 +1,1 @@
-## Note: This will require you to have a GitHub account.
+### Note: This will require you to be logged into a GitHub account.
