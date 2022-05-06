@@ -1,5 +1,5 @@
 
-## Note: This will require you to be logged into a GitHub account.
+### Note: This will require you to be logged into a GitHub account.
 
 A fork is a copy of a repository.
 
