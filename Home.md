@@ -24,3 +24,5 @@ Unity Hub can be downloaded here: https://unity3d.com/get-unity/download
 
 Unity 2021.2.15 can be downloaded here: https://unity3d.com/get-unity/download/archive
 
+The project files can be downloaded directly from GitHub here: https://github.com/ipodtouch0218/NSMB-MarioVsLuigi/archive/refs/heads/master.zip
+
