@@ -12,7 +12,7 @@ This will require you to have a Unity account and to download Unity Hub with the
 
 This will require you to download either Git, or the GitHub desktop application if you wish to clone your fork of the repository.
 
-Otherwise you can simply download the project files directly, this is recommended if you do not wish to contribute any changes you make.
+Otherwise you can simply download the project files directly from GitHub, this is recommended if you do not wish to contribute any changes you make.
 
 ## Downloads:
 
