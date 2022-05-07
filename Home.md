@@ -10,7 +10,10 @@ This will require you to have a GitHub account if you wish to: <br />
 
 This will require you to have a Unity account and to download Unity Hub with the Unity version 2021.2.15.
 
-This will require you to download either Git, or the GitHub desktop application.
+This will require you to download either Git, or the GitHub desktop application if you wish to:  <br />
+1. Contribute any changes made to the project<br />
+
+Otherwise, 
 
 ## Downloads:
 
