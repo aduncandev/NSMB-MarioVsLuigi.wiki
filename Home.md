@@ -12,7 +12,7 @@ This will require you to have a Unity account and to download Unity Hub with the
 
 This will require you to download either Git, or the GitHub desktop application if you wish to use your fork of the repository in order to make changes and contribute to the original repository.
 
-Otherwise you can simply download the project files directly from GitHub, this is recommended if you do not wish to contribute any changes you make.
+Otherwise you can simply download the project files directly from GitHub, this is recommended if you do not wish to contribute any changes you make. Please note that you will need to redownload the source every time it is updated if you want the latest changes.
 
 ## Downloads:
 
